@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+openai
+requests
+beautifulsoup4
+PyPDF2
+scikit-learn
+statsmodels
+python-dotenv
